@@ -1,4 +1,4 @@
-# 🍫 Chocolate Sales Dashboard
+# Chocolate Sales Dashboard
 
 ## Overview
 
@@ -6,7 +6,6 @@ The Chocolate Sales Dashboard is an interactive Power BI project designed to ana
 
 This project demonstrates data modeling, DAX calculations, dashboard design, and business intelligence reporting using Power BI.
 
----
 
 ## Business Objective
 
@@ -20,7 +19,6 @@ The goal of this dashboard is to help stakeholders:
 * Track profitability and shipment metrics
 * Support data-driven business decisions
 
----
 
 ## Dashboard Features
 
@@ -61,7 +59,6 @@ The goal of this dashboard is to help stakeholders:
 * Profit Percentage Analysis
 * Top and Bottom Performer Identification
 
----
 
 ## Tools & Technologies
 
@@ -72,7 +69,6 @@ The goal of this dashboard is to help stakeholders:
 * Data Visualization
 * Data Modeling
 
----
 
 ## Key Metrics
 
@@ -85,23 +81,11 @@ The goal of this dashboard is to help stakeholders:
 | Profit Percentage | Profitability Indicator   |
 | Amount per Box    | Revenue Generated per Box |
 
----
 
 ## Dashboard Preview
 
 ![Dashboard Preview](dashboard.png)
 
----
-
-## Key Insights
-
-* Organic Choco Syrup emerged as one of the highest revenue-generating products.
-* Revenue showed strong seasonal patterns with noticeable peaks during specific months.
-* Top-performing salespersons contributed significantly to overall revenue growth.
-* Geographic analysis revealed differences in revenue contribution across regions.
-* Profit margins remained consistently strong across major product categories.
-
----
 
 ## Skills Demonstrated
 
@@ -124,4 +108,4 @@ View the interactive Power BI report here:
 
 **Venkatesh Gadige**
 
-Aspiring Data Analyst passionate about transforming data into meaningful business insights through analytics, visualization, and storytelling.
+Data analytics and business intelligence projects using Power BI, DAX, and data visualization.
