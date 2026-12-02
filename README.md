@@ -6,7 +6,6 @@ The Chocolate Sales Dashboard is an interactive Power BI project designed to ana
 
 This project demonstrates data modeling, DAX calculations, dashboard design, and business intelligence reporting using Power BI.
 
-
 ## Business Objective
 
 The goal of this dashboard is to help stakeholders:
@@ -18,7 +17,6 @@ The goal of this dashboard is to help stakeholders:
 * Compare geographic sales distribution
 * Track profitability and shipment metrics
 * Support data-driven business decisions
-
 
 ## Dashboard Features
 
@@ -59,7 +57,6 @@ The goal of this dashboard is to help stakeholders:
 * Profit Percentage Analysis
 * Top and Bottom Performer Identification
 
-
 ## Tools & Technologies
 
 * Power BI
@@ -68,7 +65,6 @@ The goal of this dashboard is to help stakeholders:
 * Microsoft Excel
 * Data Visualization
 * Data Modeling
-
 
 ## Key Metrics
 
@@ -81,11 +77,13 @@ The goal of this dashboard is to help stakeholders:
 | Profit Percentage | Profitability Indicator   |
 | Amount per Box    | Revenue Generated per Box |
 
+## Open the report
+
+Download [Chocolate Sales Analysis.pbix](Chocolate%20Sales%20Analysis.pbix) and open it in Power BI Desktop. If prompted during refresh, configure the data-source paths and credentials for your environment.
 
 ## Dashboard Preview
 
-![Dashboard Preview](dashboard.png)
-
+![Dashboard Preview](Dashboard.jpeg)
 
 ## Skills Demonstrated
 
